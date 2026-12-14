@@ -1,10 +1,10 @@
 # Quantitative Model Validation & Out-Of-Time Stress Test Report
 
 - **Model Type**: LightGBM Quantile (p10/p50/p90)
-- **Model Version**: `1c76f089a5c1`
-- **Training Sample**: 804 historical IPOs (2018+ regime)
+- **Model Version**: `03938d7affc6`
+- **Training Sample**: 808 historical IPOs (2018+ regime)
 - **Features Used**: 34 engineered signals (current `FEATURE_COLUMNS`)
-- **Validated At**: 2026-12-11T07:39:14.565053+00:00
+- **Validated At**: 2026-12-14T04:59:48.481525+00:00
 - **Model Gate Status**: **⚠️ FAIL (Research Only - Not Validated)**
 
 > **Scope**: this report certifies the **premium model only**. The action
@@ -40,18 +40,18 @@ Trained outside shock windows; evaluated on out-of-time listings during downturn
 ## 3. Top Feature Importances (Median Model, ranked by split-importance)
 | Feature Column | Split Importance Score |
 |---|---|
-| `debt_equity` | 824 |
-| `roe` | 699 |
-| `ebitda_margin` | 667 |
-| `sub_x_roe` | 623 |
-| `pat_margin` | 587 |
-| `issue_size_cr` | 532 |
-| `total_bid_capital_cr` | 529 |
-| `subscription_x` | 514 |
-| `issue_price` | 470 |
-| `sub_per_crore` | 443 |
-| `pe` | 323 |
-| `log_sub` | 196 |
+| `debt_equity` | 811 |
+| `ebitda_margin` | 773 |
+| `pat_margin` | 594 |
+| `roe` | 587 |
+| `issue_size_cr` | 576 |
+| `sub_x_roe` | 558 |
+| `subscription_x` | 555 |
+| `total_bid_capital_cr` | 550 |
+| `issue_price` | 467 |
+| `sub_per_crore` | 412 |
+| `pe` | 321 |
+| `log_sub` | 183 |
 
 **Zero-importance audit:** `is_sme`, `lm_avg_gain`, `lm_pct_negative`, `lm_pct_positive`, `lm_total_ipos`, `sector_bmom20`, `sector_breadth_200d`, `sector_breadth_50d`, `sector_rs20`, `sector_trendscore` — 0 split-importance. `is_sme` may be kept for segment stratification; `pe` with zero importance means the ML model does **not** use P/E as a predictor — P/E enters only through the heuristic/rule layer (cascade + trap vetoes), which is a deliberate split but should be understood when reading scores.
 
@@ -61,10 +61,10 @@ Measured on realised listing outcomes joined to latest final predictions:
 
 | Metric | Live value | CV value (above) |
 |---|---:|---:|
-| **n reconciled** | 187 | — |
-| **MAE** | **13.40%** | 15.86% |
-| **Directional accuracy** | **69.8%** | 61.2% |
-| **\|err\| > 15%** | 55 | — |
+| **n reconciled** | 191 | — |
+| **MAE** | **13.29%** | 15.86% |
+| **Directional accuracy** | **69.4%** | 61.2% |
+| **\|err\| > 15%** | 56 | — |
 | **\|err\| > 30%** | 12 | — |
 
 > CV numbers describe the training regime. **Live numbers describe what you

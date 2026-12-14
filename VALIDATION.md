@@ -1,10 +1,10 @@
 # Quantitative Model Validation & Out-Of-Time Stress Test Report
 
 - **Model Type**: LightGBM Quantile (p10/p50/p90)
-- **Model Version**: `03938d7affc6`
-- **Training Sample**: 808 historical IPOs (2018+ regime)
+- **Model Version**: `0f862e28cf51`
+- **Training Sample**: 807 historical IPOs (2018+ regime)
 - **Features Used**: 34 engineered signals (current `FEATURE_COLUMNS`)
-- **Validated At**: 2026-12-14T04:59:48.481525+00:00
+- **Validated At**: 2026-12-14T05:40:49.382999+00:00
 - **Model Gate Status**: **⚠️ FAIL (Research Only - Not Validated)**
 
 > **Scope**: this report certifies the **premium model only**. The action
@@ -20,10 +20,10 @@ Cross-validation evaluated across 5 folds with 5% chronological embargo
 
 | Metric | Measured Value | Benchmark Target | Gate Status |
 |---|---|---|---|
-| **Mean Absolute Error (MAE)** | **15.86%** | < 20.0% | PASS |
-| **Root Mean Squared Error (RMSE)** | **23.00%** | < 30.0% | PASS |
-| **Directional Accuracy** | **61.2%** | > 60.0% | PASS |
-| **80% Prediction Interval Coverage** | **58.8%** | 70.0% - 90.0% | REVIEW |
+| **Mean Absolute Error (MAE)** | **15.72%** | < 20.0% | PASS |
+| **Root Mean Squared Error (RMSE)** | **22.81%** | < 30.0% | PASS |
+| **Directional Accuracy** | **62.4%** | > 60.0% | PASS |
+| **80% Prediction Interval Coverage** | **57.6%** | 70.0% - 90.0% | REVIEW |
 
 ---
 
@@ -40,20 +40,20 @@ Trained outside shock windows; evaluated on out-of-time listings during downturn
 ## 3. Top Feature Importances (Median Model, ranked by split-importance)
 | Feature Column | Split Importance Score |
 |---|---|
-| `debt_equity` | 811 |
-| `ebitda_margin` | 773 |
-| `pat_margin` | 594 |
-| `roe` | 587 |
-| `issue_size_cr` | 576 |
-| `sub_x_roe` | 558 |
-| `subscription_x` | 555 |
-| `total_bid_capital_cr` | 550 |
-| `issue_price` | 467 |
-| `sub_per_crore` | 412 |
-| `pe` | 321 |
-| `log_sub` | 183 |
+| `ebitda_margin` | 647 |
+| `debt_equity` | 587 |
+| `sub_x_roe` | 556 |
+| `roe` | 553 |
+| `total_bid_capital_cr` | 500 |
+| `lm_avg_gain` | 496 |
+| `issue_size_cr` | 472 |
+| `pat_margin` | 464 |
+| `issue_price` | 337 |
+| `subscription_x` | 334 |
+| `lm_pct_negative` | 334 |
+| `lm_total_ipos` | 331 |
 
-**Zero-importance audit:** `is_sme`, `lm_avg_gain`, `lm_pct_negative`, `lm_pct_positive`, `lm_total_ipos`, `sector_bmom20`, `sector_breadth_200d`, `sector_breadth_50d`, `sector_rs20`, `sector_trendscore` — 0 split-importance. `is_sme` may be kept for segment stratification; `pe` with zero importance means the ML model does **not** use P/E as a predictor — P/E enters only through the heuristic/rule layer (cascade + trap vetoes), which is a deliberate split but should be understood when reading scores.
+**Zero-importance audit:** `is_sme`, `sector_bmom20`, `sector_breadth_200d`, `sector_breadth_50d`, `sector_rs20`, `sector_trendscore`, `sub_blockbuster`, `sub_trap_zone` — 0 split-importance. `is_sme` may be kept for segment stratification; `pe` with zero importance means the ML model does **not** use P/E as a predictor — P/E enters only through the heuristic/rule layer (cascade + trap vetoes), which is a deliberate split but should be understood when reading scores.
 
 ## 3b. Live reconciliation (trust this over CV)
 
@@ -62,8 +62,8 @@ Measured on realised listing outcomes joined to latest final predictions:
 | Metric | Live value | CV value (above) |
 |---|---:|---:|
 | **n reconciled** | 191 | — |
-| **MAE** | **13.29%** | 15.86% |
-| **Directional accuracy** | **69.4%** | 61.2% |
+| **MAE** | **13.27%** | 15.72% |
+| **Directional accuracy** | **69.4%** | 62.4% |
 | **\|err\| > 15%** | 56 | — |
 | **\|err\| > 30%** | 12 | — |
 

@@ -4,8 +4,8 @@ Scores the **decision layer** (action ladder + relative_score + trap rules)
 against realised listing gains. Companion to `VALIDATION.md`, which
 certifies only the LightGBM premium model.
 
-- **Joined outcomes**: 183 IPOs with actual gains + latest final prediction
-- **Generated**: 2026-12-14T11:15:18+05:30
+- **Joined outcomes**: 191 IPOs with actual gains + latest final prediction
+- **Generated**: 2026-12-17T13:06:55+05:30
 
 ## 1. Action hit rates
 
@@ -13,7 +13,7 @@ certifies only the LightGBM premium model.
 |---|---:|---:|---:|---:|---:|
 | MUST_BUY | 35 | 91.4% | +42.6% | +47.0% | -10.1% | (n=35; treat as indicative)
 | BUY | 22 | 81.8% | +25.5% | +31.2% | -0.8% | (n=22; treat as indicative)
-| IGNORE | 126 | 52.4% | +4.5% | +13.1% | -8.4% | (n=126)
+| IGNORE | 134 | 51.5% | +4.4% | +13.0% | -7.6% | (n=134)
 
 ## 2. Baseline comparison (the alpha question)
 
@@ -22,9 +22,9 @@ Our BUY selection must beat naive baselines or the score adds no value.
 | Strategy | n | hit rate | avg gain |
 |---|---:|---:|---:|
 | ours (MUST_BUY|BUY) | 57 | 87.7% | +36.0% |
-| baseline: buy all | 183 | 63.4% | +14.3% |
-| baseline: GMP >= 15% | 57 | 91.2% | +41.5% |
-| baseline: sub_signal >= 10 | 128 | 65.6% | +19.8% |
+| baseline: buy all | 191 | 62.3% | +13.8% |
+| baseline: GMP >= 15% | 58 | 91.4% | +41.3% |
+| baseline: sub_signal >= 10 | 129 | 65.9% | +19.8% |
 
 > If `ours` does not beat `baseline: GMP >= 15%`, the composite score is not adding selection alpha over raw market sentiment.
 
@@ -32,8 +32,8 @@ Our BUY selection must beat naive baselines or the score adds no value.
 
 | Group | n | % positive | avg gain |
 |---|---:|---:|---:|
-| TRAP-regime | 41 | 51.2% | +7.0% |
-| Other IGNORE | 85 | 52.9% | +3.2% |
+| TRAP-regime | 42 | 52.4% | +7.5% |
+| Other IGNORE | 92 | 51.1% | +2.9% |
 
 > Trap rules are justified only if TRAP-regime IPOs underperform ordinary IGNOREs (lower % positive / lower avg gain).
 
@@ -41,10 +41,10 @@ Our BUY selection must beat naive baselines or the score adds no value.
 
 | Quartile | n | score range | avg gain | % positive |
 |---|---:|---|---:|---:|
-| Q1 | 44 | 1-6 | +0.4% | 43.2% |
-| Q2 | 44 | 6-41 | +5.3% | 56.8% |
-| Q3 | 44 | 42-90 | +7.7% | 65.9% |
-| Q4 | 41 | 92-99 | +43.2% | 87.8% |
+| Q1 | 46 | 1-6 | +0.7% | 43.5% |
+| Q2 | 46 | 6-38 | +3.4% | 52.2% |
+| Q3 | 46 | 39-89 | +7.3% | 65.2% |
+| Q4 | 43 | 90-99 | +43.2% | 88.4% |
 
 > A useful score shows monotonically increasing avg gain from Q1->Q4.
 
@@ -64,10 +64,10 @@ Select `relative_score >= X` as the buy rule; how does it do?
 
 ## 6. Live model metrics (reconciliation)
 
-- **n**: 183
-- **MAE**: 13.06%
-- **Directional accuracy**: 69.9% (n=183)
-- **|err|>15%**: 53 · **|err|>30%**: 11
+- **n**: 191
+- **MAE**: 12.96%
+- **Directional accuracy**: 70.2% (n=191)
+- **|err|>15%**: 54 · **|err|>30%**: 11
 
 > These are **live** numbers and will diverge from CV metrics in `VALIDATION.md`. Trust these for operational expectations.
 

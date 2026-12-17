@@ -29,7 +29,7 @@
     <a href="models.html" class="nav-tab active">🧠 Model Analytics</a>
   </div>
   <div class="nav-meta">
-    <span class="pulse-dot"></span> Cycle: 2026-12-14 11:42:32 IST
+    <span class="pulse-dot"></span> Cycle: 2026-12-17 12:32:02 IST
   </div>
 </nav>
 
@@ -37,7 +37,7 @@
 <!-- HERO — TRIMMED -->
 <div class="model-header-hero" style="padding:14px 16px;">
   <div style="font-size:15px;font-weight:800;color:#fff;">🧠 Model Analytics — 34 Features, 2266 IPOs</div>
-  <div style="font-size:11px;color:#94a3b8;margin-top:4px;">LightGBM Quantile p10/p50/p90 · 5-fold purged CV + bear OOS · 12.9% CV MAE · Updated 2026-12-14</div>
+  <div style="font-size:11px;color:#94a3b8;margin-top:4px;">LightGBM Quantile p10/p50/p90 · 5-fold purged CV + bear OOS · 12.8% CV MAE · Updated 2026-12-17</div>
 </div>
 
 <!-- SEGMENT NAVIGATION TABS -->
@@ -67,17 +67,17 @@
     </div>
     <div class="model-kpi-card highlight-mb">
       <div class="model-kpi-label">Cross-Validation MAE</div>
-      <div class="model-kpi-val" style="color:#10b981;">12.91%</div>
+      <div class="model-kpi-val" style="color:#10b981;">12.82%</div>
       <div class="model-kpi-sub">5-Fold Purged K-Fold with 5% Embargo</div>
     </div>
     <div class="model-kpi-card highlight-mb">
       <div class="model-kpi-label">80% Interval Coverage</div>
-      <div class="model-kpi-val" style="color:#38bdf8;">59.1%</div>
+      <div class="model-kpi-val" style="color:#38bdf8;">61.1%</div>
       <div class="model-kpi-sub">Empirical [p10 ~ p90] Capture Rate</div>
     </div>
     <div class="model-kpi-card highlight-mb">
       <div class="model-kpi-label">Directional Accuracy</div>
-      <div class="model-kpi-val" style="color:#a78bfa;">71.6%</div>
+      <div class="model-kpi-val" style="color:#a78bfa;">70.6%</div>
       <div class="model-kpi-sub">Sign prediction correctness (> 0%)</div>
     </div>
     <div class="model-kpi-card highlight-success">
@@ -92,7 +92,7 @@
     </div>
     <div class="model-kpi-card">
       <div class="model-kpi-label">Training Scope</div>
-      <div class="model-kpi-val">264 IPOs</div>
+      <div class="model-kpi-val">270 IPOs</div>
       <div class="model-kpi-sub">2018+ Verified Mainboard Dataset</div>
     </div>
   </div>
@@ -234,8 +234,8 @@
               <td><span class="feat-category-badge feat-cat-fin">Financials & Quality</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Balance sheet financial leverage ratio from DRHP.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Total Debt / Total Net Worth</code></td>
-              <td class="num"><b style="color:#60a5fa;">649</b></td>
-              <td class="num" style="color:#94a3b8;">9.5%</td>
+              <td class="num"><b style="color:#60a5fa;">614</b></td>
+              <td class="num" style="color:#94a3b8;">9.0%</td>
             </tr>
             
             <tr>
@@ -243,26 +243,8 @@
               <td><span class="feat-category-badge feat-cat-fin">Financials & Quality</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Operating EBITDA margin % from DRHP audited financials.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">EBITDA / Total Revenue * 100</code></td>
-              <td class="num"><b style="color:#60a5fa;">560</b></td>
-              <td class="num" style="color:#94a3b8;">8.2%</td>
-            </tr>
-            
-            <tr>
-              <td><b style="color:#fff;font-size:11.5px;">lm_avg_gain</b></td>
-              <td><span class="feat-category-badge feat-cat-lm">Lead Manager Alpha</span></td>
-              <td style="color:#cbd5e1;font-size:11px;">Historical average listing gain of issues lead-managed by the banker.</td>
-              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Mean listing gain % across historical portfolio</code></td>
-              <td class="num"><b style="color:#60a5fa;">517</b></td>
-              <td class="num" style="color:#94a3b8;">7.6%</td>
-            </tr>
-            
-            <tr>
-              <td><b style="color:#fff;font-size:11.5px;">subscription_x</b></td>
-              <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
-              <td style="color:#cbd5e1;font-size:11px;">Total over-subscription multiplier across all bidder categories.</td>
-              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Total Bids / Total Issue Size (shares)</code></td>
-              <td class="num"><b style="color:#60a5fa;">510</b></td>
-              <td class="num" style="color:#94a3b8;">7.5%</td>
+              <td class="num"><b style="color:#60a5fa;">579</b></td>
+              <td class="num" style="color:#94a3b8;">8.4%</td>
             </tr>
             
             <tr>
@@ -270,8 +252,17 @@
               <td><span class="feat-category-badge feat-cat-fin">Financials & Quality</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Profit After Tax (PAT) margin % from DRHP audited financials.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">PAT / Total Revenue * 100</code></td>
-              <td class="num"><b style="color:#60a5fa;">487</b></td>
-              <td class="num" style="color:#94a3b8;">7.2%</td>
+              <td class="num"><b style="color:#60a5fa;">484</b></td>
+              <td class="num" style="color:#94a3b8;">7.1%</td>
+            </tr>
+            
+            <tr>
+              <td><b style="color:#fff;font-size:11.5px;">lm_avg_gain</b></td>
+              <td><span class="feat-category-badge feat-cat-lm">Lead Manager Alpha</span></td>
+              <td style="color:#cbd5e1;font-size:11px;">Historical average listing gain of issues lead-managed by the banker.</td>
+              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Mean listing gain % across historical portfolio</code></td>
+              <td class="num"><b style="color:#60a5fa;">474</b></td>
+              <td class="num" style="color:#94a3b8;">6.9%</td>
             </tr>
             
             <tr>
@@ -279,8 +270,17 @@
               <td><span class="feat-category-badge feat-cat-fin">Financials & Quality</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Return on Equity (ROE) % from DRHP audited financials.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">PAT / Average Net Worth * 100</code></td>
-              <td class="num"><b style="color:#60a5fa;">467</b></td>
-              <td class="num" style="color:#94a3b8;">6.9%</td>
+              <td class="num"><b style="color:#60a5fa;">461</b></td>
+              <td class="num" style="color:#94a3b8;">6.7%</td>
+            </tr>
+            
+            <tr>
+              <td><b style="color:#fff;font-size:11.5px;">subscription_x</b></td>
+              <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
+              <td style="color:#cbd5e1;font-size:11px;">Total over-subscription multiplier across all bidder categories.</td>
+              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Total Bids / Total Issue Size (shares)</code></td>
+              <td class="num"><b style="color:#60a5fa;">428</b></td>
+              <td class="num" style="color:#94a3b8;">6.2%</td>
             </tr>
             
             <tr>
@@ -288,8 +288,8 @@
               <td><span class="feat-category-badge feat-cat-lm">Lead Manager Alpha</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Banker track record volume / experience sample size.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Total IPO deals managed in database</code></td>
-              <td class="num"><b style="color:#60a5fa;">391</b></td>
-              <td class="num" style="color:#94a3b8;">5.8%</td>
+              <td class="num"><b style="color:#60a5fa;">411</b></td>
+              <td class="num" style="color:#94a3b8;">6.0%</td>
             </tr>
             
             <tr>
@@ -297,17 +297,17 @@
               <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Total capital locked in application bids (₹ Crores).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Issue Size (Cr) * Total Subscription X</code></td>
-              <td class="num"><b style="color:#60a5fa;">380</b></td>
-              <td class="num" style="color:#94a3b8;">5.6%</td>
+              <td class="num"><b style="color:#60a5fa;">399</b></td>
+              <td class="num" style="color:#94a3b8;">5.8%</td>
             </tr>
             
             <tr>
-              <td><b style="color:#fff;font-size:11.5px;">sub_x_roe</b></td>
-              <td><span class="feat-category-badge feat-cat-interaction">Interaction</span></td>
-              <td style="color:#cbd5e1;font-size:11px;">Demand-quality interaction: subscription leverage on capital efficiency.</td>
-              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">subscription_x * roe / 100</code></td>
-              <td class="num"><b style="color:#60a5fa;">368</b></td>
-              <td class="num" style="color:#94a3b8;">5.4%</td>
+              <td><b style="color:#fff;font-size:11.5px;">sub_per_crore</b></td>
+              <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
+              <td style="color:#cbd5e1;font-size:11px;">Normalized demand intensity per unit issue size.</td>
+              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Total Subscription X / Issue Size (Cr)</code></td>
+              <td class="num"><b style="color:#60a5fa;">382</b></td>
+              <td class="num" style="color:#94a3b8;">5.6%</td>
             </tr>
             
             <tr>
@@ -315,8 +315,17 @@
               <td><span class="feat-category-badge feat-cat-lm">Lead Manager Alpha</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Historical win rate: % of managed issues listing positive (> 0%).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Count(Gain > 0) / Total IPOs * 100</code></td>
-              <td class="num"><b style="color:#60a5fa;">350</b></td>
-              <td class="num" style="color:#94a3b8;">5.1%</td>
+              <td class="num"><b style="color:#60a5fa;">372</b></td>
+              <td class="num" style="color:#94a3b8;">5.4%</td>
+            </tr>
+            
+            <tr>
+              <td><b style="color:#fff;font-size:11.5px;">sub_x_roe</b></td>
+              <td><span class="feat-category-badge feat-cat-interaction">Interaction</span></td>
+              <td style="color:#cbd5e1;font-size:11px;">Demand-quality interaction: subscription leverage on capital efficiency.</td>
+              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">subscription_x * roe / 100</code></td>
+              <td class="num"><b style="color:#60a5fa;">360</b></td>
+              <td class="num" style="color:#94a3b8;">5.3%</td>
             </tr>
             
             <tr>
@@ -325,7 +334,7 @@
               <td style="color:#cbd5e1;font-size:11px;">Final offer issue cut-off price per share in ₹.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Offer Price in INR</code></td>
               <td class="num"><b style="color:#60a5fa;">323</b></td>
-              <td class="num" style="color:#94a3b8;">4.8%</td>
+              <td class="num" style="color:#94a3b8;">4.7%</td>
             </tr>
             
             <tr>
@@ -333,8 +342,8 @@
               <td><span class="feat-category-badge feat-cat-structure">Issue Structure</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Total capital raised in the offering (Fresh + OFS) in ₹ Crores.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Total Issue Size in INR Crores</code></td>
-              <td class="num"><b style="color:#60a5fa;">315</b></td>
-              <td class="num" style="color:#94a3b8;">4.6%</td>
+              <td class="num"><b style="color:#60a5fa;">305</b></td>
+              <td class="num" style="color:#94a3b8;">4.4%</td>
             </tr>
             
             <tr>
@@ -342,17 +351,8 @@
               <td><span class="feat-category-badge feat-cat-lm">Lead Manager Alpha</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Discount risk factor: % of managed issues opening in discount (< -5%).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Count(Gain < -5%) / Total IPOs * 100</code></td>
-              <td class="num"><b style="color:#60a5fa;">299</b></td>
-              <td class="num" style="color:#94a3b8;">4.4%</td>
-            </tr>
-            
-            <tr>
-              <td><b style="color:#fff;font-size:11.5px;">sub_per_crore</b></td>
-              <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
-              <td style="color:#cbd5e1;font-size:11px;">Normalized demand intensity per unit issue size.</td>
-              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Total Subscription X / Issue Size (Cr)</code></td>
-              <td class="num"><b style="color:#60a5fa;">284</b></td>
-              <td class="num" style="color:#94a3b8;">4.2%</td>
+              <td class="num"><b style="color:#60a5fa;">292</b></td>
+              <td class="num" style="color:#94a3b8;">4.3%</td>
             </tr>
             
             <tr>
@@ -360,8 +360,8 @@
               <td><span class="feat-category-badge feat-cat-fin">Financials & Quality</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Price-to-Earnings valuation multiple at offer price.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Issue Price / Post-Issue Diluted EPS</code></td>
-              <td class="num"><b style="color:#60a5fa;">239</b></td>
-              <td class="num" style="color:#94a3b8;">3.5%</td>
+              <td class="num"><b style="color:#60a5fa;">290</b></td>
+              <td class="num" style="color:#94a3b8;">4.2%</td>
             </tr>
             
             <tr>
@@ -369,8 +369,8 @@
               <td><span class="feat-category-badge feat-cat-structure">Issue Structure</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Minimum application lot size (number of shares per lot).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">Market Lot Size</code></td>
-              <td class="num"><b style="color:#60a5fa;">173</b></td>
-              <td class="num" style="color:#94a3b8;">2.5%</td>
+              <td class="num"><b style="color:#60a5fa;">156</b></td>
+              <td class="num" style="color:#94a3b8;">2.3%</td>
             </tr>
             
             <tr>
@@ -378,8 +378,8 @@
               <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Log-transformed total bid capital volume.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">ln(1 + Total Bid Capital Cr)</code></td>
-              <td class="num"><b style="color:#60a5fa;">122</b></td>
-              <td class="num" style="color:#94a3b8;">1.8%</td>
+              <td class="num"><b style="color:#60a5fa;">117</b></td>
+              <td class="num" style="color:#94a3b8;">1.7%</td>
             </tr>
             
             <tr>
@@ -387,7 +387,7 @@
               <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Log-transformed demand elasticity to capture diminishing returns.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">ln(1 + Subscription X)</code></td>
-              <td class="num"><b style="color:#60a5fa;">98</b></td>
+              <td class="num"><b style="color:#60a5fa;">94</b></td>
               <td class="num" style="color:#94a3b8;">1.4%</td>
             </tr>
             
@@ -396,8 +396,8 @@
               <td><span class="feat-category-badge feat-cat-structure">Issue Structure</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Log-transformed issue size (captures float liquidity friction).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">ln(Issue Size Cr)</code></td>
-              <td class="num"><b style="color:#60a5fa;">64</b></td>
-              <td class="num" style="color:#94a3b8;">0.9%</td>
+              <td class="num"><b style="color:#60a5fa;">66</b></td>
+              <td class="num" style="color:#94a3b8;">1.0%</td>
             </tr>
             
             <tr>
@@ -405,8 +405,8 @@
               <td><span class="feat-category-badge feat-cat-structure">Issue Structure</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Log-transformed issue price scale.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">ln(Issue Price)</code></td>
-              <td class="num"><b style="color:#60a5fa;">54</b></td>
-              <td class="num" style="color:#94a3b8;">0.8%</td>
+              <td class="num"><b style="color:#60a5fa;">64</b></td>
+              <td class="num" style="color:#94a3b8;">0.9%</td>
             </tr>
             
             <tr>
@@ -414,8 +414,8 @@
               <td><span class="feat-category-badge feat-cat-signal">Signal Quality</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Street sentiment bucket: -1 toxic (≤0%), 0 neutral (0-10%), 1 sweet (10-20%), 2 blockbuster (20%+).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">bucket(gmp_gain_pct)</code></td>
-              <td class="num"><b style="color:#60a5fa;">35</b></td>
-              <td class="num" style="color:#94a3b8;">0.5%</td>
+              <td class="num"><b style="color:#60a5fa;">63</b></td>
+              <td class="num" style="color:#94a3b8;">0.9%</td>
             </tr>
             
             <tr>
@@ -423,8 +423,8 @@
               <td><span class="feat-category-badge feat-cat-structure">Issue Structure</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Log-transformed lot size.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">ln(Lot Size)</code></td>
-              <td class="num"><b style="color:#60a5fa;">27</b></td>
-              <td class="num" style="color:#94a3b8;">0.4%</td>
+              <td class="num"><b style="color:#60a5fa;">32</b></td>
+              <td class="num" style="color:#94a3b8;">0.5%</td>
             </tr>
             
             <tr>
@@ -432,8 +432,8 @@
               <td><span class="feat-category-badge feat-cat-interaction">Interaction</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Low-leverage quality flag: D/E < 0.5 indicates clean balance sheet.</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">1 if debt_equity < 0.5 else 0</code></td>
-              <td class="num"><b style="color:#60a5fa;">22</b></td>
-              <td class="num" style="color:#94a3b8;">0.3%</td>
+              <td class="num"><b style="color:#60a5fa;">28</b></td>
+              <td class="num" style="color:#94a3b8;">0.4%</td>
             </tr>
             
             <tr>
@@ -441,17 +441,8 @@
               <td><span class="feat-category-badge feat-cat-signal">Signal Quality</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Flag: GMP unavailable (street has not priced this issue).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">1 if GMP is None else 0</code></td>
-              <td class="num"><b style="color:#60a5fa;">21</b></td>
-              <td class="num" style="color:#94a3b8;">0.3%</td>
-            </tr>
-            
-            <tr>
-              <td><b style="color:#fff;font-size:11.5px;">sub_moderate</b></td>
-              <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
-              <td style="color:#cbd5e1;font-size:11px;">Indicator flag for healthy baseline demand (3x - 10x subscription).</td>
-              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">1 if 3 <= Subscription X < 10 else 0</code></td>
-              <td class="num"><b style="color:#60a5fa;">19</b></td>
-              <td class="num" style="color:#94a3b8;">0.3%</td>
+              <td class="num"><b style="color:#60a5fa;">24</b></td>
+              <td class="num" style="color:#94a3b8;">0.4%</td>
             </tr>
             
             <tr>
@@ -459,7 +450,7 @@
               <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Indicator flag for strong institutional interest (10x - 50x subscription).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">1 if 10 <= Subscription X <= 50 else 0</code></td>
-              <td class="num"><b style="color:#60a5fa;">17</b></td>
+              <td class="num"><b style="color:#60a5fa;">23</b></td>
               <td class="num" style="color:#94a3b8;">0.3%</td>
             </tr>
             
@@ -468,7 +459,16 @@
               <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Warning flag for borderline undersubscription trap (1x - 3x subscription).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">1 if 1 <= Subscription X < 3 else 0</code></td>
-              <td class="num"><b style="color:#60a5fa;">4</b></td>
+              <td class="num"><b style="color:#60a5fa;">5</b></td>
+              <td class="num" style="color:#94a3b8;">0.1%</td>
+            </tr>
+            
+            <tr>
+              <td><b style="color:#fff;font-size:11.5px;">sub_moderate</b></td>
+              <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
+              <td style="color:#cbd5e1;font-size:11px;">Indicator flag for healthy baseline demand (3x - 10x subscription).</td>
+              <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">1 if 3 <= Subscription X < 10 else 0</code></td>
+              <td class="num"><b style="color:#60a5fa;">5</b></td>
               <td class="num" style="color:#94a3b8;">0.1%</td>
             </tr>
             
@@ -477,7 +477,7 @@
               <td><span class="feat-category-badge feat-cat-demand">Demand & Liquidity</span></td>
               <td style="color:#cbd5e1;font-size:11px;">Indicator flag for extreme retail/HNI frenzy (> 50x subscription).</td>
               <td><code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px;color:#93c5fd;font-size:10px;">1 if Subscription X > 50 else 0</code></td>
-              <td class="num"><b style="color:#60a5fa;">2</b></td>
+              <td class="num"><b style="color:#60a5fa;">3</b></td>
               <td class="num" style="color:#94a3b8;">0.0%</td>
             </tr>
             
@@ -1096,7 +1096,7 @@
 <script>
 // Initialize Chart.js Horizontal Bar Charts
 document.addEventListener('DOMContentLoaded', function() {
-  const mbImp = {"is_sme": 0.0, "issue_price": 323.0, "log_price": 54.0, "issue_size_cr": 315.0, "log_size": 64.0, "lot_size": 173.0, "log_lot": 27.0, "subscription_x": 510.0, "log_sub": 98.0, "total_bid_capital_cr": 380.0, "log_bid_capital": 122.0, "sub_trap_zone": 4.0, "sub_moderate": 19.0, "sub_high": 17.0, "sub_blockbuster": 2.0, "sub_per_crore": 284.0, "lm_total_ipos": 391.0, "lm_avg_gain": 517.0, "lm_pct_positive": 350.0, "lm_pct_negative": 299.0, "pat_margin": 487.0, "ebitda_margin": 560.0, "debt_equity": 649.0, "roe": 467.0, "pe": 239.0, "is_gmp_missing": 21.0, "gmp_tier": 35.0, "sub_x_roe": 368.0, "de_low": 22.0, "sector_trendscore": 0.0, "sector_breadth_50d": 0.0, "sector_breadth_200d": 0.0, "sector_rs20": 0.0, "sector_bmom20": 0.0};
+  const mbImp = {"is_sme": 0.0, "issue_price": 323.0, "log_price": 64.0, "issue_size_cr": 305.0, "log_size": 66.0, "lot_size": 156.0, "log_lot": 32.0, "subscription_x": 428.0, "log_sub": 94.0, "total_bid_capital_cr": 399.0, "log_bid_capital": 117.0, "sub_trap_zone": 5.0, "sub_moderate": 5.0, "sub_high": 23.0, "sub_blockbuster": 3.0, "sub_per_crore": 382.0, "lm_total_ipos": 411.0, "lm_avg_gain": 474.0, "lm_pct_positive": 372.0, "lm_pct_negative": 292.0, "pat_margin": 484.0, "ebitda_margin": 579.0, "debt_equity": 614.0, "roe": 461.0, "pe": 290.0, "is_gmp_missing": 24.0, "gmp_tier": 63.0, "sub_x_roe": 360.0, "de_low": 28.0, "sector_trendscore": 0.0, "sector_breadth_50d": 0.0, "sector_breadth_200d": 0.0, "sector_rs20": 0.0, "sector_bmom20": 0.0};
   const smeImp = {"is_sme": 0.0, "issue_price": 368.0, "log_price": 74.0, "issue_size_cr": 480.0, "log_size": 104.0, "lot_size": 18.0, "log_lot": 4.0, "subscription_x": 411.0, "log_sub": 131.0, "total_bid_capital_cr": 270.0, "log_bid_capital": 79.0, "sub_trap_zone": 7.0, "sub_moderate": 5.0, "sub_high": 1.0, "sub_blockbuster": 0.0, "sub_per_crore": 313.0, "lm_total_ipos": 420.0, "lm_avg_gain": 468.0, "lm_pct_positive": 275.0, "lm_pct_negative": 282.0, "pat_margin": 449.0, "ebitda_margin": 712.0, "debt_equity": 760.0, "roe": 541.0, "pe": 174.0, "is_gmp_missing": 7.0, "gmp_tier": 23.0, "sub_x_roe": 617.0, "de_low": 7.0, "sector_trendscore": 0.0, "sector_breadth_50d": 0.0, "sector_breadth_200d": 0.0, "sector_rs20": 0.0, "sector_bmom20": 0.0};
 
   // 1. MB Feature Importance Chart
